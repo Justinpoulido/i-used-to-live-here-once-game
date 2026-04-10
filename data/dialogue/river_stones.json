@@ -1,0 +1,19 @@
+{
+  "speaker": "Narrator",
+  "inspect": [
+    "The stepping stones sit lower in the water than they used to, rounded off by years of patient rain.",
+    "You remember hopping them without looking down, one hand full of shoes, laughing because the river sounded like applause under you.",
+    "Now the water moves around the stones as if it has room for every year you misplaced."
+  ],
+  "speak": [
+    "You call toward the riverbank out of habit.",
+    "Only the current answers, repeating itself in a softer language."
+  ],
+  "speak_after_truth": [
+    "You try once more, not loudly, only enough to prove there is still a voice to spend.",
+    "Across the water, two children pause in their game and look around as if a cold thread had touched the backs of their necks.",
+    "They cannot hear the words. They only feel the place where the words should have been.",
+    "The river keeps moving. You understand, at last, what crossed it and what did not."
+  ]
+}
+

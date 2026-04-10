@@ -1,0 +1,27 @@
+{
+  "speaker": "Narrator",
+  "inspect": [
+    "The front door is weathered to a color between bone and dust.",
+    "You stand before it with the strong feeling that one more remembered thing would be enough to make the house answer.",
+    "Not yet, it seems. Not quite."
+  ],
+  "inspect_after_memories": [
+    "The wood grain sharpens under your gaze until it feels less like paint and more like a record of touch.",
+    "Then the missing piece of the walk turns and looks back at you: the house has not failed to welcome you. It has been welcoming only what is left.",
+    "You have been returning by habit, by longing, by the route memory takes when the body can no longer follow.",
+    "The strangeness in the yard was never distance. It was the quiet fact that you arrived alone."
+  ],
+  "inspect_after_truth": [
+    "The door no longer seems closed.",
+    "It simply belongs to another kind of arrival."
+  ],
+  "speak": [
+    "You tell the house that you are home.",
+    "The porch holds the sentence for a second and lets it go."
+  ],
+  "speak_after_truth": [
+    "You say the same words again, and now they sound like something spoken beside a bed after the room has emptied.",
+    "The house knows you. It just cannot open in your direction anymore."
+  ]
+}
+
